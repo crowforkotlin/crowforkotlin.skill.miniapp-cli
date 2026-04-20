@@ -1,0 +1,32 @@
+{
+  "name": "wxminiapp-cli",
+  "version": "1.0.0",
+  "description": "微信小程序自动化截图工具 - WeChat MiniProgram automation screenshot CLI",
+  "main": "miniapp.js",
+  "bin": {
+    "wxminiapp": "./miniapp.js"
+  },
+  "scripts": {
+    "start": "node miniapp.js"
+  },
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "wxminiapp",
+    "screenshot",
+    "automation"
+  ],
+  "author": "crowforkotlin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crowforkotlin/crowforkotlin.skill.miniapp-cli.git"
+  },
+  "homepage": "https://github.com/crowforkotlin/crowforkotlin.skill.miniapp-cli",
+  "engines": {
+    "node": ">=14.14.0"
+  },
+  "dependencies": {
+    "miniprogram-automator": "latest"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+package-lock.json
+
+# Local config (use miniapp config to set per-machine paths)
+miniapp.properties
